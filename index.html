@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ozzie Works – Indie Mobile Games</title>
+  <meta name="description" content="Ozzie Works is an independent mobile game studio from Istanbul, Turkey. Currently developing Eternal Ascent and Mama Duck Run.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="container nav">
+      <a href="#" class="logo"><span class="logo-mark">OW</span><span class="name">Ozzie Works</span></a>
+      <ul>
+        <li><a href="#games">Games</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Small studio.<br><span>Big fun.</span></h1>
+        <p>Ozzie Works is an independent mobile game studio from Istanbul, crafting simple, joyful games you can pick up anytime.</p>
+        <a href="#games" class="btn">See our games</a>
+      </div>
+    </section>
+
+    <section id="games" class="alt">
+      <div class="container">
+        <h2 class="section-title">Our Games</h2>
+        <p class="section-sub">Currently in development – coming soon to iOS &amp; Android.</p>
+
+        <div class="games">
+          <article class="game">
+            <div class="game-art">
+              <img src="images/eternal-ascent.jpg" alt="Eternal Ascent artwork" style="object-position: center 45%;">
+              <span class="badge">Coming Soon</span>
+            </div>
+            <div class="game-body">
+              <h3>Eternal Ascent</h3>
+              <p>Climb higher and higher in an endless journey upward. How far can you go before you fall?</p>
+              <div class="tags">
+                <span class="tag">Mobile</span>
+                <span class="tag">Arcade</span>
+                <span class="tag">In Development</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="game">
+            <div class="game-art">
+              <img src="images/mama-duck-run.webp" alt="Mama Duck Run artwork" style="object-position: center 35%;">
+              <span class="badge">Coming Soon</span>
+            </div>
+            <div class="game-body">
+              <h3>Mama Duck Run</h3>
+              <p>Help Mama Duck lead her ducklings safely home. Dodge obstacles, gather your little ones and run!</p>
+              <div class="tags">
+                <span class="tag">Mobile</span>
+                <span class="tag">Runner</span>
+                <span class="tag">In Development</span>
+              </div>
+              <a href="privacy.html" class="game-link">Privacy Policy →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <h2 class="section-title">About</h2>
+        <div class="about">
+          <p>Ozzie Works is a one-person indie studio founded by <strong>Oguzhan Cerci</strong> in Istanbul, Turkey.</p>
+          <p>We make mobile games that are easy to learn, fun to play and polished with care. Our first titles are on the way – stay tuned!</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="alt">
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+        <p class="section-sub">Questions, feedback or business inquiries? Get in touch.</p>
+        <div class="contact-grid">
+          <div class="contact-card">
+            <div class="icon">👤</div>
+            <h4>Developer</h4>
+            <p>Oguzhan Cerci</p>
+          </div>
+          <div class="contact-card">
+            <div class="icon">✉️</div>
+            <h4>Email</h4>
+            <a href="mailto:oguzhancerci@gmail.com">oguzhancerci@gmail.com</a>
+          </div>
+          <div class="contact-card">
+            <div class="icon">📍</div>
+            <h4>Location</h4>
+            <p>Istanbul, Turkey</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© <span id="year">2026</span> Ozzie Works · Oguzhan Cerci</span>
+      <a href="privacy.html">Mama Duck Run Privacy Policy</a>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
